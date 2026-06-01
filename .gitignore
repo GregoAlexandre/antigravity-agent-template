@@ -1,0 +1,17 @@
+﻿# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Agent logs/scratch
+.gemini/
+scratch/
+browser_recordings/
+html_artifacts/
+*walkthrough.md
+*implementation_plan.md
+*task.md
